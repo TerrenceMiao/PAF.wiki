@@ -6,4 +6,4 @@
 - Run application on localhost: *$M2_HOME/bin/mvn jetty:run -Ddaemon=false*
 - Go to: http://localhost:8082/pol/admin/loadCsv to load ALL CSV files into database
 - Go to web interface: http://localhost:8082/pol/app/locate/
-- Go to Solr interface: http://localhost:8082/solr/admin/*
+- Go to Solr interface: http://localhost:8082/solr/admin/
